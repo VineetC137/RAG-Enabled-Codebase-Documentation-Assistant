@@ -1,0 +1,2 @@
+# This directory can store downloaded models (optional)
+# Models are typically cached by sentence-transformers and Ollama automatically

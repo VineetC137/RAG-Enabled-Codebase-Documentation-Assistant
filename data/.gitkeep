@@ -1,0 +1,3 @@
+# This directory stores local data
+# - chroma_db/: Vector database storage (auto-created)
+# - cache/: Model cache (auto-created)

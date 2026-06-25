@@ -1,0 +1,23 @@
+# Core Dependencies (100% FREE & Open-Source)
+langchain>=0.1.0
+langchain-community>=0.0.20
+langgraph>=0.0.20
+sentence-transformers>=2.2.0
+chromadb>=0.4.0
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# LLM Providers (Optional - for faster responses)
+langchain-groq>=0.1.0  # Free tier: 30 req/min
+langchain-google-genai>=1.0.0  # Free tier: 15 req/min
+
+# Development Dependencies
+pytest>=7.4.0
+hypothesis>=6.82.0
+black>=23.7.0
+mypy>=1.5.0
+ruff>=0.0.285
+pre-commit>=3.3.3
+
+# Web UI
+gradio>=4.0.0
